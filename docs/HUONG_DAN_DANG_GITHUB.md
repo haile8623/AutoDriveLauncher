@@ -1,47 +1,44 @@
-# Hướng Dẫn Đưa Website AutoDrive Launcher Lên GitHub Pages (Miễn Phí 100%)
+# Hướng Dẫn Đưa / Cập Nhật Website AutoDrive Launcher v4.1.0 Lên GitHub Pages (Tiếng Việt 100%)
 
-Thư mục `docs/` đã được đóng gói đầy đủ toàn bộ giao diện trang web, bộ ảnh thực tế, mã VietQR Agribank và file tải trực tiếp **`downloads/AutoDriveLauncher-v3.0.0.apk`**.
-
----
-
-## Cách 1 — Đẩy bằng Git từ máy tính (Khuyên dùng, chỉ mất 2 phút)
-
-1. **Tạo Repository mới trên GitHub:**
-   - Đăng nhập [github.com](https://github.com) → bấm dấu **`+`** góc trên phải → **New repository**.
-   - Đặt tên kho (VD: `AutoDriveLauncher`), chọn **Public** → bấm **Create repository**.
-
-2. **Đẩy mã nguồn & thư mục `docs/` lên GitHub** (mở PowerShell trong thư mục `AutoDriveLauncher`):
-   ```powershell
-   cd "C:\Users\hongh\.gemini\antigravity\scratch\AutoDriveLauncher"
-   git init
-   git branch -M main
-   git add docs/ README.md
-   git commit -m "Release AutoDrive Launcher v3.0.0 website & APK"
-   git remote add origin https://github.com/<TEN_TAI_KHOAN_CUA_BAN>/AutoDriveLauncher.git
-   git push -u origin main
-   ```
-   *(Nếu bạn muốn đẩy cả mã nguồn Android app lên cùng kho đó, chỉ cần thay `git add docs/ README.md` bằng `git add .` — file `.gitignore` mặc định sẽ giữ kho gọn gàng).*
-
-3. **Bật GitHub Pages:**
-   - Mở kho `AutoDriveLauncher` trên GitHub → vào tab **Settings** → chọn **Pages** ở menu trái.
-   - Ở mục **Build and deployment → Source**, chọn **Deploy from a branch**.
-   - Ở mục **Branch**, chọn **`main`** và thư mục **`/docs`** → bấm **Save**.
-   - Chờ khoảng 30–60 giây, tải lại trang sẽ thấy đường link website chính thức:
-     `https://<TEN_TAI_KHOAN_CUA_BAN>.github.io/AutoDriveLauncher/`
+Thư mục `docs/` đã được cập nhật trọn vẹn lên phiên bản **`v4.1.0`**, bao gồm:
+- File tải trực tiếp duy nhất **`docs/downloads/AutoDriveLauncher-v4.1.0.apk`** (`9,03 MB`, đã dọn sạch các bản APK cũ `v3.0.0` và `v3.1.0`).
+- Bộ ảnh chụp thực tế mới nhất của `v4.0` – `v4.1` (`1280×720` và màn cũ `1024×600`).
+- Mã **VietQR Agribank** của tác giả **Le Hai** (`STK: 8200205069694`) và hướng dẫn cài đặt chi tiết.
 
 ---
 
-## Cách 2 — Tải thẳng lên trên trình duyệt GitHub (Không cần gõ lệnh Git)
+## Cách 1 — Cập nhật trực tiếp trên trình duyệt GitHub (Nhanh nhất, không cần gõ lệnh)
 
-1. Tạo Repository mới đặt tên `AutoDriveLauncher` (chọn **Public**).
-2. Chọn **uploading an existing file**, kéo thả toàn bộ thư mục **`docs`** (gồm `index.html`, `.nojekyll`, `assets/`, `downloads/AutoDriveLauncher-v3.0.0.apk`) vào trình duyệt → bấm **Commit changes**.
-3. Vào **Settings → Pages → Branch: `main` → Folder: `/docs` → Save**.
+### Trường hợp bạn ĐÃ có sẵn kho `AutoDriveLauncher` trên GitHub:
+1. Mở kho `AutoDriveLauncher` trên [github.com](https://github.com) bằng trình duyệt máy tính.
+2. **Xóa 2 file APK cũ trên GitHub (cho kho gọn nhẹ):**
+   - Bấm vào thư mục `docs` → `downloads`.
+   - Bấm vào file `AutoDriveLauncher-v3.0.0.apk` (nếu có) → bấm biểu tượng **`...`** góc trên phải → **Delete file** → **Commit changes**.
+   - Làm tương tự để xóa `AutoDriveLauncher-v3.1.0.apk` (nếu có).
+3. **Tải bản `v4.1.0` mới lên:**
+   - Quay lại trang gốc của kho `AutoDriveLauncher` → bấm nút **Add file** (Thêm tệp) → chọn **Upload files** (Tải tệp lên).
+   - Mở thư mục `C:\Users\hongh\.gemini\antigravity\scratch\AutoDriveLauncher` trên máy tính, kéo thả toàn bộ thư mục **`docs`** và tệp **`README.md`** vào khung tải lên của trình duyệt (GitHub sẽ tự ghi đè các tệp đã cập nhật).
+   - Chờ tải xong hết ảnh & tệp `AutoDriveLauncher-v4.1.0.apk` → kéo xuống cuối trang nhập ghi chú `Cap nhat AutoDrive Launcher v4.1.0` → bấm nút xanh **Commit changes** (Lưu thay đổi).
+4. Chờ khoảng **30–60 giây** rồi mở lại đường link trang web GitHub Pages của bạn (nhấn `Ctrl + F5` để tải giao diện mới nhất).
+
+### Trường hợp bạn tạo kho mới lần đầu:
+1. Đăng nhập [github.com](https://github.com) → bấm dấu **`+`** góc trên phải → **New repository** → đặt tên `AutoDriveLauncher` → chọn **Public** → **Create repository**.
+2. Bấm **uploading an existing file** → kéo thả thư mục **`docs`** và tệp **`README.md`** vào → bấm **Commit changes**.
+3. Vào thẻ **Settings** → cột trái chọn **Pages** → mục **Branch** chọn **`main`** và thư mục **`/docs`** → bấm **Save**.
+4. Chờ ~60 giây, địa chỉ web chính thức sẽ hiện ở đầu trang: `https://<TEN_TAI_KHOAN_GITHUB>.github.io/AutoDriveLauncher/`
 
 ---
 
-## Cách cập nhật phiên bản APK mới sau này (`v3.0.1`, `v3.1.0`…)
+## Cách 2 — Đẩy nhanh bằng lệnh Git (PowerShell)
 
-1. Chép file APK mới (VD `AutoDriveLauncher-v3.0.1.apk`) vào thư mục `docs/downloads/`.
-2. Mở `docs/assets/js/app.js`, thêm 1 khối phiên bản mới lên đầu mảng `RELEASES`.
-3. Mở `docs/index.html`, cập nhật đường link nút tải sang `downloads/AutoDriveLauncher-v3.0.1.apk`.
-4. Chạy `git add docs/ ; git commit -m "Update v3.0.1" ; git push` — GitHub Pages tự động cập nhật sau ~30 giây!
+Mở **PowerShell** trên Windows và chạy (thay `<TEN_TAI_KHOAN_GITHUB>` bằng tên tài khoản GitHub của bạn):
+
+```powershell
+cd "C:\Users\hongh\.gemini\antigravity\scratch\AutoDriveLauncher"
+git init
+git branch -M main
+git add docs/ README.md
+git commit -m "Cap nhat AutoDrive Launcher v4.1.0"
+git remote add origin https://github.com/<TEN_TAI_KHOAN_GITHUB>/AutoDriveLauncher.git
+git push -u origin main --force
+```

@@ -1,34 +1,71 @@
 // Danh sách các phiên bản APK — mỗi lần nâng cấp chỉ cần thêm 1 mục mới lên đầu mảng này
 const RELEASES = [
   {
-    version: "3.0.0",
-    date: "19/12/2026",
-    size: "7,62 MB",
-    file: "downloads/AutoDriveLauncher-v3.0.0.apk",
+    version: "4.1.0",
+    date: "23/12/2026",
+    size: "9,03 MB",
+    file: "downloads/AutoDriveLauncher-v4.1.0.apk",
     isLatest: true,
-    sha256: "ccc4ebd28eb0c8ef70bd4dfc4124a28ed4fd77404ad55156a5b7d28b8a21ff57",
+    sha256: "7e43c7cd1272c175edaa6e96f701924fd201a455937f74072dd4fdece83bc1a9",
     notes: [
-      "Tự động xuất tên file APK theo từng số phiên bản (AutoDriveLauncher-v3.0.0.apk).",
-      "15 mẫu xe góc chính diện sắc nét (thêm Kia Seltos, Ford Ranger Wildtrak, VinFast VF 8) chuẩn WebP gọn nhẹ + Gara lưu nhiều ảnh cá nhân.",
-      "Hiệu ứng Đèn pha LED & Bóng gầm 3D + HUD Lái Đêm Toàn Màn Hình v2 (hỗ trợ Lật gương kính lái & điều khiển nhạc).",
-      "Bố cục Home linh hoạt (Đảo cột Trái↔Phải, Swap 2 khung, Tỷ lệ cột & Độ bo góc 10/18/24dp).",
-      "Mini-Map GPS v3 (xoay hướng xe Heading-Up, La bàn, Zoom +/-/◎) & Khung Thời tiết 5 ngày + La bàn GPS.",
-      "Nhúng trực tiếp mọi app đã cài chạy song song 2 khung qua Dual Virtual Display + Shizuku (không cần Root).",
-      "Lịch sử Hành trình SQLite, hỗ trợ phím cứng vô-lăng (SWC) & kết nối OBD2 Bluetooth (ELM327).",
-      "Bỏ khung viền màn hình Toàn bộ ứng dụng 7×4 (icon lớn sắc nét) & gỡ phần cảnh báo tốc độ để phát triển riêng sau."
+      "Tinh gọn & phối lại toàn bộ 32 Theme tách biệt màu sắc rõ rệt (8 Cảnh thật Việt Nam • 11 Màu buồng lái độc bản • 4 Cảnh Vector • 4 Mùa • 5 Ngũ Hành Bản Mệnh; chuyển riêng Mùa Đông & Mệnh Kim sang nền sáng dịu chống chói ban ngày).",
+      "Khắc phục triệt để tiếng lời chào & thông báo bé trên đầu OXPRO/FYT: ép phát giọng nói TTS qua luồng loa Media chính (STREAM_MUSIC), xin AudioFocus tự hạ nhỏ nhạc khi đọc, tích hợp khuếch đại LoudnessEnhancer (0 → +15 dB, mặc định +10 dB) kèm thanh chỉnh & nút Nghe thử trong Cài đặt.",
+      "Căn bằng phẳng chân bánh xe, giảm hơn 50% cảm giác vểnh đuôi trên toàn bộ 25 mẫu xe Gara (giữ nguyên Hyundai Avante 2011 làm chuẩn)."
     ]
   },
   {
-    version: "2.0.0",
-    date: "19/12/2026",
-    size: "12,5 MB",
+    version: "4.0.1",
+    date: "23/12/2026",
+    size: "9,03 MB",
     file: null,
     isLatest: false,
     notes: [
-      "Kho 31 Theme chia 4 chủ đề (Màu sắc, Phong cảnh, 4 Mùa, Ngũ Hành Bản Mệnh có tra theo năm sinh).",
-      "3 phong cách Đồng hồ tốc độ (Tối giản, Thể thao Sport, HUD số lớn) & viền sáng Ambient Glow.",
-      "4 hoa văn chìm nền Home, thanh Dock toàn chiều ngang nhấn giữ thêm/bớt, luôn hiện thanh System Bars.",
-      "Lời chào giọng nói tiếng Việt (TTS), bảng chỉnh nhanh Âm lượng/Độ sáng & mã VietQR Agribank."
+      "Khắc phục triệt để lỗi cửa sổ Freeform (YouTube, Vietmap…) đè lên hộp thoại: tự động căn gọn bảng Điều khiển nhanh (Âm lượng/Độ sáng), Gara xe, Chọn ứng dụng Dock, Menu khung & HUD Lái đêm sang cột đối diện khung app (YouTube/Vietmap vẫn chạy liên tục không bị che hay gián đoạn)."
+    ]
+  },
+  {
+    version: "4.0.0",
+    date: "23/12/2026",
+    size: "9,03 MB",
+    file: null,
+    isLatest: false,
+    notes: [
+      "Tối ưu hiệu năng chuyên sâu cho màn hình ô tô đời cũ 2GB RAM (1024×600): thêm 3 Chế độ Hiệu năng (Tự động / Siêu nhẹ / Đầy đủ 3D), đồng hồ tốc độ 0% CPU khi đỗ xe, Lazy-load MapView/WebView bằng ViewStub tiết kiệm 80–120 MB RAM, cache ảnh RGB_565 & Smart Resume.",
+      "Thêm 3 Góc nhìn tài xế (Cân bằng 53/47, Khung App lớn 40/60, Tập trung Lái xe) + 2 cỡ Thanh Dock (Gọn 50dp / Chuẩn 62dp).",
+      "Thêm Thanh chuyển nhanh 3 app yêu thích 1 chạm ngay cạnh dấu + trong khung vuông lớn (nhấn giữ icon để đổi app ghim)."
+    ]
+  },
+  {
+    version: "3.4.0",
+    date: "23/12/2026",
+    size: "9,01 MB",
+    file: null,
+    isLatest: false,
+    notes: [
+      "Nâng cấp kiến trúc 1 Khung Ứng dụng Vuông Lớn (0dp không bo góc khớp 100% mép app khi chạy) toàn chiều cao cột phải.",
+      "Chuyển sang SurfaceView + idleSurface keep-alive kết hợp HomeKeepService giúp giữ phiên ứng dụng ổn định, không nhấp nháy hay tải lại khi chuyển màn hình."
+    ]
+  },
+  {
+    version: "3.2.0",
+    date: "21/12/2026",
+    size: "9,00 MB",
+    file: null,
+    isLatest: false,
+    notes: [
+      "Bổ sung trọn bộ 6 màu Ford EcoSport (2016–2020) — nâng Gara lên 26 mẫu xe • 9 hãng chia 3 cấp Hãng → Dòng xe → Màu sơn.",
+      "Tỷ lệ thu phóng Virtual Supersampling chống phóng to (55%–100%, mặc định 75%), bắt tín hiệu ACC ON/OFF & công cụ Chẩn đoán 1 chạm OXPRO/FYT/TS10."
+    ]
+  },
+  {
+    version: "3.1.0",
+    date: "20/12/2026",
+    size: "8,63 MB",
+    file: null,
+    isLatest: false,
+    notes: [
+      "8 Theme ảnh thật Việt Nam (Cờ Đỏ Sao Vàng, Hà Nội Hồ Gươm, Hà Giang Mã Pí Lèng, TP.HCM Landmark 81, Hạ Long, Hải Vân, Đà Lạt, Đêm Cực Quang).",
+      "HUD Lái Đêm Toàn Màn Hình v2 (Lật gương kính lái), Mini-Map GPS v3 (Heading-Up), OBD2 Bluetooth ELM327, phím cứng vô-lăng SWC & màn hình Ứng dụng 7×4 không viền."
     ]
   }
 ];
@@ -74,7 +111,7 @@ function initReleases() {
       : `<span class="spec-tag">Bản trước</span>`;
     const actionBtn = rel.file
       ? `<a class="btn btn-primary btn-sm" href="${rel.file}" download>⬇ Tải v${rel.version} (${rel.size})</a>`
-      : `<span class="spec-tag">Đã tích hợp trong v3.0.0</span>`;
+      : `<span class="spec-tag">Đã tích hợp trong v4.1.0</span>`;
     const notesHtml = rel.notes.map((n) => `<li>${n}</li>`).join("");
     return `
       <div class="glass-card release-item">
